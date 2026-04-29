@@ -1,5 +1,5 @@
 package com.java;
 
-public class Demo2 {
+public class Demo3 {
 
 }
